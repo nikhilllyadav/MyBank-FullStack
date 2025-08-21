@@ -1,0 +1,27 @@
+# --- General ---
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+
+# --- Node / React frontend ---
+bank-portal-frontend/node_modules/
+bank-portal-frontend/build/
+bank-portal-frontend/dist/
+bank-portal-frontend/.env
+bank-portal-frontend/.cache/
+
+# --- Java / Spring Boot backend ---
+bank-portal-backend/target/
+bank-portal-backend/.mvn/
+bank-portal-backend/.idea/
+bank-portal-backend/.classpath
+bank-portal-backend/.project
+bank-portal-backend/.settings/
+bank-portal-backend/.env
+
+# --- IDE stuff ---
+.vscode/
+.idea/
+*.iml
